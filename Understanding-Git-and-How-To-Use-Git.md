@@ -6,7 +6,7 @@ Git is a tool for managing Code Development Projects with logging on changes mad
 
 
 <details>
-<summary>Learning by Example</summary>
+<summary><h2>Learning by Example</h2></summary>
 ## Learning by Example
 
 1. Open the **File Explorer** on your Windows Machine
