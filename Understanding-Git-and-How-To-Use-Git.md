@@ -13,5 +13,10 @@ Git is a tool for managing Code Development Projects with logging on changes mad
 https://github.com/macavall/dotnetcodespacetest/assets/43223084/2e638e10-b32b-43cc-a59f-3c43825448cb
 
 3. Open the `Command Line` and navigate to the created directory
-4. 
+4. Write the command `git init` to initialize the Git Repository
+
+https://github.com/macavall/dotnetcodespacetest/assets/43223084/eb361e79-9fd2-4b27-a626-5eb20e30374d
+
+5. Create a branch to do work on with `git checkout -b <BRANCH_NAME>`
+
 
