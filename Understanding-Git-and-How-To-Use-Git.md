@@ -17,6 +17,8 @@ https://github.com/macavall/dotnetcodespacetest/assets/43223084/2e638e10-b32b-43
 
 https://github.com/macavall/dotnetcodespacetest/assets/43223084/eb361e79-9fd2-4b27-a626-5eb20e30374d
 
-5. Create a branch to do work on with `git checkout -b <BRANCH_NAME>`
+5. Create a branch to do work on with `git checkout -b <BRANCH_NAME>` and let's add some code
+
+https://github.com/macavall/dotnetcodespacetest/assets/43223084/6b8768bd-fc9c-4e59-bd76-1136cf67fd4f
 
 
