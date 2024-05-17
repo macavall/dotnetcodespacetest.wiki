@@ -12,7 +12,7 @@ Git is a tool for managing Code Development Projects with logging on changes mad
 
 <details>
 
-<summary>Git Init And Commit Video</summary>
+<summary>Create File in File Windows Explorer Video</summary>
 
 https://github.com/macavall/dotnetcodespacetest/assets/43223084/2e638e10-b32b-43cc-a59f-3c43825448cb
 
@@ -21,7 +21,13 @@ https://github.com/macavall/dotnetcodespacetest/assets/43223084/2e638e10-b32b-43
 3. Open the `Command Line` and navigate to the created directory
 4. Write the command `git init` to initialize the Git Repository
 
+<details>
+
+<summary>Git Init And Commit Video</summary>
+
 https://github.com/macavall/dotnetcodespacetest/assets/43223084/eb361e79-9fd2-4b27-a626-5eb20e30374d
+
+<details>
 
 5. Create a branch to do work on with `git checkout -b <BRANCH_NAME>` and let's add some code
 
