@@ -11,11 +11,14 @@ This CodeSpace Setup Guide will be show how to install the following categories:
    - [C# Dev Kit](#extension-install)
 
 ## Azure CLI
+   - Press `Ctrl` + `~` to open the **Terminal**
+   - `curl -L https://aka.ms/InstallAzureCli | bash`
 
 ## Azure Function Core Tools
 
 # Extension Install
    - Install Azure Tools via the Extensions on the right hand side of CodeSpace
 
-https://github.com/macavall/dotnetcodespacetest/assets/43223084/1db14536-dc7a-4278-8b7b-59368a3e54c0
+
+https://github.com/macavall/dotnetcodespacetest/assets/43223084/5dec84ae-d652-49d3-9a00-b50cc2f82dfd
 
