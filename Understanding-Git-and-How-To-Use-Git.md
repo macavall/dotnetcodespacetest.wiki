@@ -7,7 +7,6 @@ Git is a tool for managing Code Development Projects with logging on changes mad
 
 <details>
 <summary><h2>Learning by Example</h2></summary>
-## Learning by Example
 
 1. Open the **File Explorer** on your Windows Machine
 2. Create a Directory in any location within the User Directory (i.e. `C:\Users\<User>\MyTestDirectory`)
