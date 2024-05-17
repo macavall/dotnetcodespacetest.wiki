@@ -11,12 +11,21 @@ https://github.com/macavall/dotnetcodespacetest/assets/43223084/73923197-9514-46
 
 </details>
 
-3. 
+3. Next we'll attain the GitHub Repo URL to use in the command line
 
 <details>
 <summary>GitHub Finish Repository Creation and Copy Repository URL Video</summary>
 
 https://github.com/macavall/dotnetcodespacetest/assets/43223084/916703ec-3ef0-4756-824e-4615dcc01e3e
+
+</details>
+
+4. 
+
+<details>
+<summary>GitHub Finish Repository Creation and Copy Repository URL Video</summary>
+
+
 
 </details>
 
