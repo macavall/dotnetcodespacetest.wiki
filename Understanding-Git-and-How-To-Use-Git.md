@@ -21,4 +21,6 @@ https://github.com/macavall/dotnetcodespacetest/assets/43223084/eb361e79-9fd2-4b
 
 https://github.com/macavall/dotnetcodespacetest/assets/43223084/6b8768bd-fc9c-4e59-bd76-1136cf67fd4f
 
+6. Use a `rebase` to make changes in the new branch to `master` branch
+
 
