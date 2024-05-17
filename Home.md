@@ -18,7 +18,8 @@ This CodeSpace Setup Guide will be show how to install the following categories:
 ## Azure Function Core Tools
    - `curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg`
    - `sudo mv microsoft.gpg /etc/apt/trusted.gpg.d/microsoft.gpg`
-   - 
+   - `sudo apt-get update`
+   - `sudo apt-get install azure-functions-core-tools-4`
 
 # Extension Install
    - Install Azure Tools via the Extensions on the right hand side of CodeSpace
