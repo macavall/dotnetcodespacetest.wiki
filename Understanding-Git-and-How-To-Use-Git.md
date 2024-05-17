@@ -21,7 +21,7 @@ https://github.com/macavall/dotnetcodespacetest/assets/43223084/2e638e10-b32b-43
 <details>
 <summary>Git Init And Commit Video</summary>
 https://github.com/macavall/dotnetcodespacetest/assets/43223084/eb361e79-9fd2-4b27-a626-5eb20e30374d
-<details>
+</details>
 
 5. Create a branch to do work on with `git checkout -b <BRANCH_NAME>` and let's add some code
 
