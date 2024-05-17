@@ -12,9 +12,7 @@ Git is a tool for managing Code Development Projects with logging on changes mad
 
 <details>
 
-<summary>Tips for collapsed sections</summary>
-
-### You can add a header
+<summary>Git Init And Commit Video</summary>
 
 https://github.com/macavall/dotnetcodespacetest/assets/43223084/2e638e10-b32b-43cc-a59f-3c43825448cb
 
