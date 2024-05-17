@@ -12,7 +12,9 @@ Git is a tool for managing Code Development Projects with logging on changes mad
 
 <details>
 <summary>Create File in File Windows Explorer Video</summary>
+
 https://github.com/macavall/dotnetcodespacetest/assets/43223084/2e638e10-b32b-43cc-a59f-3c43825448cb
+
 </details>
 
 3. Open the `Command Line` and navigate to the created directory
