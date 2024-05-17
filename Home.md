@@ -6,11 +6,13 @@ This CodeSpace Setup Guide will be show how to install the following categories:
 
 ## VSCode Extensions
    - [Azure Tools](#extension-install)
-   - Docker
-   - GitHub Lens
+   - [Docker](#extension-install)
+   - [GitHub Lens](#extension-install)
 C# Dev Kit
-2. Azure CLI
-3. Azure Function Core Tools
+
+## Azure CLI
+
+## Azure Function Core Tools
 
 # Extension Install
    - Install Azure Tools via the Extensions on the right hand side of CodeSpace
