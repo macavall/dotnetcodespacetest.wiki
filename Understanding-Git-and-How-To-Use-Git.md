@@ -1,22 +1,6 @@
 # Git
 Git is a tool for managing Code Development Projects with logging on changes made and who made the changes.
 
-<details>
-
-<summary>Tips for collapsed sections</summary>
-
-### You can add a header
-
-You can add text within a collapsed section. 
-
-You can add an image or a code block, too.
-
-```ruby
-   puts "Hello World"
-```
-
-</details>
-
 ## Pre-Requisites
    - Install [Git-SCM](https://git-scm.com/)
 
@@ -26,7 +10,15 @@ You can add an image or a code block, too.
 2. Create a Directory in any location within the User Directory (i.e. `C:\Users\<User>\MyTestDirectory`)
 3. Create a **.txt** file in the created directory
 
+<details>
+
+<summary>Tips for collapsed sections</summary>
+
+### You can add a header
+
 https://github.com/macavall/dotnetcodespacetest/assets/43223084/2e638e10-b32b-43cc-a59f-3c43825448cb
+
+</details>
 
 3. Open the `Command Line` and navigate to the created directory
 4. Write the command `git init` to initialize the Git Repository
