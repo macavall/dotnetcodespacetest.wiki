@@ -8,7 +8,7 @@ This CodeSpace Setup Guide will be show how to install the following categories:
    - [Azure Tools](#extension-install)
    - [Docker](#extension-install)
    - [GitHub Lens](#extension-install)
-C# Dev Kit
+   - [C# Dev Kit](#extension-install)
 
 ## Azure CLI
 
