@@ -1,6 +1,22 @@
 # Git
 Git is a tool for managing Code Development Projects with logging on changes made and who made the changes.
 
+<details>
+
+<summary>Tips for collapsed sections</summary>
+
+### You can add a header
+
+You can add text within a collapsed section. 
+
+You can add an image or a code block, too.
+
+```ruby
+   puts "Hello World"
+```
+
+</details>
+
 ## Pre-Requisites
    - Install [Git-SCM](https://git-scm.com/)
 
