@@ -12,7 +12,8 @@ This CodeSpace Setup Guide will be show how to install the following categories:
 
 ## Azure CLI
    - Press `Ctrl` + `~` to open the **Terminal**
-   - `curl -L https://aka.ms/InstallAzureCli | bash`
+   - Run command `curl -L https://aka.ms/InstallAzureCli | bash`
+   - Wait to finish, may take several minutes
 
 ## Azure Function Core Tools
 
