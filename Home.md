@@ -3,11 +3,13 @@
 CodeSpace Setup requires very little _prerequisites_, because the environment is completely on the GitHub site.
 
 This CodeSpace Setup Guide will be show how to install the following categories:
+
+[ToC]
 1. VSCode Extensions
-  - #Azure Tools
-  - Docker
-  - GitHub Lens
-  - C# Dev Kit
+###Azure Tools
+Docker
+GitHub Lens
+C# Dev Kit
 2. Azure CLI
 3. Azure Function Core Tools
 
