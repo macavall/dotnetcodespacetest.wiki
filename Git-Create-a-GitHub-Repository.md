@@ -5,7 +5,7 @@ Steps to create a GitHub Repository
 2. Open the **Profile** and then **Repositories** menu item
 
 <details>
-<summary>GitHub Open Repositories</summary>
+<summary>GitHub Open Repositories Video</summary>
 
 https://github.com/macavall/dotnetcodespacetest/assets/43223084/73923197-9514-46a5-bddc-c85d83b25c96
 
