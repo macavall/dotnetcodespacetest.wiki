@@ -4,7 +4,7 @@ CodeSpace Setup requires very little _prerequisites_, because the environment is
 
 This CodeSpace Setup Guide will be show how to install the following categories:
 
-[Markdown Editor](#markdown-editor)
+[Markdown - Markdown Editor](#Markdown-Editor)
 
 1. VSCode Extensions
    - Azure Tools
@@ -156,7 +156,7 @@ klsdkjflks
 sldfkjsdlkfj  
 
 
-[Markdown - Markdown Editor](#Markdown-Editor)
+[Markdown Editor](#markdown-editor)
 [My Header](#Link)
    - This is my hello section
 
