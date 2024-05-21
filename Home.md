@@ -12,6 +12,10 @@ This CodeSpace Setup Guide will be show how to install the following categories:
 
 ## Azure CLI
    - Press `Ctrl` + `~` to open the **Terminal**
+      - Another method is opening the **Terminal** by going to File -> 
+
+![image](https://github.com/macavall/dotnetcodespacetest/assets/43223084/14986a54-c160-45e5-8d0f-fb3c3cf14cbf)
+
    - Run command `curl -L https://aka.ms/InstallAzureCli | bash`
    - Wait to finish, may take several minutes
 
